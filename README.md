@@ -11,7 +11,7 @@ Currently, I'm focusing on improving my skills in **Cybersecurity, Python, and A
 ## 🚀 About Me
 
 * 🎓 Informatics Student
-* 💻 Interested in **Web Development & Software Engineering**
+* 💻 Interested in **Software Engineering**
 * 🔐 Exploring **Cybersecurity, Penetration Testing & CTF**
 * 🤖 Learning **Artificial Intelligence & Machine Learning**
 * 🐍 Currently improving my **Python** skills
