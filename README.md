@@ -51,14 +51,6 @@ Currently, I'm focusing on improving my skills in **Web Development, Cybersecuri
 * ⚙️ Burp Suite
 * 🐧 Kali Linux / Parrot OS
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diamond-glitchE&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diamond-glitch&layout=compact&theme=tokyonight" height="170"/>
-</p>
-
----
 
 ## 📚 Currently Learning
 
@@ -74,20 +66,3 @@ Artificial Intelligence
 ├── Machine Learning
 ├── Computer Vision
 └── AI Applications
-
-## 📫 Connect With Me
-
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>“Keep learning, keep building, keep hacking.”</i>
-</p>
