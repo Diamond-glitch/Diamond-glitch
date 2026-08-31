@@ -28,11 +28,6 @@ Currently, I'm focusing on improving my skills in **Web Development, Cybersecuri
   <img src="https://skillicons.dev/icons?i=cpp,python,php,js" />
 </p>
 
-### Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,laravel,nodejs" />
-</p>
 
 ### Database
 
@@ -56,52 +51,12 @@ Currently, I'm focusing on improving my skills in **Web Development, Cybersecuri
 * ⚙️ Burp Suite
 * 🐧 Kali Linux / Parrot OS
 
----
-
-## 📌 Featured Projects
-
-### 🌱 Climate Action Web Application
-
-A web-based application designed to help users understand their carbon emissions and receive personalized climate-action recommendations.
-
-**Focus:** Web Development · AI · Environmental Awareness
-
----
-
-### 🔐 Cybersecurity & CTF Projects
-
-Collection of my experiments, write-ups, and learning projects related to cybersecurity and Capture The Flag challenges.
-
-**Focus:** Web Security · Pentesting · Reverse Engineering · Exploitation
-
----
-
-### 🤖 AI & Machine Learning Projects
-
-Projects and experiments created while learning Artificial Intelligence and Machine Learning.
-
-**Focus:** Python · Machine Learning · Computer Vision · Data Analysis
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="170"/>
 </p>
-
----
-
-## 🔥 Current Goals
-
-* [ ] Improve Python & Machine Learning
-* [ ] Build more full-stack web applications
-* [ ] Improve penetration testing skills
-* [ ] Participate in more CTF competitions
-* [ ] Learn Reverse Engineering
-* [ ] Build useful AI-powered applications
-* [ ] Contribute to Open Source
 
 ---
 
@@ -119,15 +74,6 @@ Artificial Intelligence
 ├── Machine Learning
 ├── Computer Vision
 └── AI Applications
-
-Web Development
-├── Laravel
-├── JavaScript
-├── REST API
-└── Database
-```
-
----
 
 ## 📫 Connect With Me
 
