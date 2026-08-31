@@ -4,7 +4,7 @@
 
 I'm an Informatics student who enjoys building applications, exploring cybersecurity, and learning about Artificial Intelligence.
 
-Currently, I'm focusing on improving my skills in **Web Development, Cybersecurity, Python, and AI** while building projects to strengthen my practical experience.
+Currently, I'm focusing on improving my skills in **Cybersecurity, Python, and AI** while building projects to strengthen my practical experience.
 
 ---
 
