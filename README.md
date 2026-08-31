@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Agus Prasetya
 
-### 💻 Informatics Student | Web Developer | Cybersecurity Enthusiast
+### 💻 Informatics Student | Cybersecurity Enthusiast
 
 I'm an Informatics student who enjoys building applications, exploring cybersecurity, and learning about Artificial Intelligence.
 
