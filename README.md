@@ -25,7 +25,7 @@ Currently, I'm focusing on improving my skills in **Cybersecurity, Python, and A
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,php" />
 </p>
 
 
